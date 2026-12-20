@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>許祐銓｜個人履歷與作品集</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand">許祐銓</a>
+      <div class="nav-links">
+        <a href="#about">關於我</a>
+        <a href="#experience">經歷</a>
+        <a href="#works">作品集</a>
+        <button id="themeToggle" type="button" class="btn-ghost">切換主題</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <p class="tag">雲林斗六 · 國立臺北教育大學 藝術與造型設計學系</p>
+      <h1>許祐銓</h1>
+      <p class="lead">
+        從小喜歡畫自己喜歡的東西，也喜歡深度探索所愛的事物；以<strong>圖文作家</strong>為目標，結合手繪敘事與數位呈現。
+      </p>
+      <div class="chips">
+        <span class="chip">圖文創作</span>
+        <span class="chip">角色插畫</span>
+        <span class="chip">黑白線稿與敘事</span>
+        <span class="chip">HTML / CSS / JS</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>個人簡介</h2>
+      <p>
+        來自雲林縣斗六市，現就讀國立臺北教育大學藝術與造型設計學系。創作上重視角色神態、畫面節奏與主題深掘，期望透過圖文連載、短篇漫畫與視覺專題建立個人風格。
+      </p>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>學歷與經歷</h2>
+      <div class="timeline">
+        <article class="card">
+          <h3>國立臺北教育大學｜藝術與造型設計學系</h3>
+          <p class="meta">在校期間</p>
+          <p>專注造形基礎、角色描繪與視覺敘事訓練，並將手繪作品延伸至數位展示。</p>
+        </article>
+        <article class="card">
+          <h3>網站設計課程黑克松</h3>
+          <p class="meta">課程實作／競賽經驗</p>
+          <p>參與校內網站設計課程黑克松，在限定時間內完成企劃、版面切版與互動展示。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="section-head">
+        <h2>作品集</h2>
+        <div class="filters" role="group" aria-label="作品篩選">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="mono">黑白敘事</button>
+          <button class="filter-btn" data-filter="color">彩繪角色</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="work-card" data-category="mono"
+          data-title="四格角色情緒拼貼"
+          data-desc="以螺旋拍紙本進行黑白四格人物拼貼，強化眼神、網點與留白對比。"
+          data-img="./assets/assetswork-color.jpg.jpg">
+          <img src="./assets/assetswork-color.jpg.jpg" alt="四格角色情緒拼貼" />
+          <div class="work-body">
+            <h3>四格角色情緒拼貼</h3>
+            <p>黑白手繪・角色張力</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="color"
+          data-title="蔚藍角色插畫習作"
+          data-desc="圍繞藍色系主調處理髮絲高光、服裝結構與視覺焦點。"
+          data-img="./assets/assetswork-mono.jpg.jpg">
+          <img src="./assets/assetswork-mono.jpg.jpg" alt="蔚藍角色插畫習作" />
+          <div class="work-body">
+            <h3>蔚藍角色插畫習作</h3>
+            <p>彩繪插畫・光影層次</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="workModal" class="modal">
+    <button id="closeModal" class="modal-close" aria-label="關閉">✕</button>
+    <img id="modalImg" src="" alt="" />
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
