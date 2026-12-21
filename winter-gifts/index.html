@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冬日贈禮選物誌｜首頁</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">🎄</span><span>冬日贈禮選物誌</span></a>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">首頁</a>
+        <a class="nav-link" href="gifts.html">禮物篩選</a>
+        <a class="nav-link" href="guide.html">挑禮指南</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">🌙 深色模式</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">✦ 2026 聖誕選物企劃</div>
+        <h1>依預算與風格挑禮物，不再在派對前夕慌張</h1>
+        <p>支援預算與風格篩選、價格排序、隨機抽籤與深色模式。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="gifts.html">進入禮物篩選器 →</a>
+          <a class="btn btn-secondary" href="guide.html">閱讀挑禮指南</a>
+        </div>
+      </div>
+      <aside class="spotlight" id="spotlightCard"></aside>
+    </section>
+    <section class="section">
+      <div class="section-head"><div><h2>編輯精選三款</h2><p>涵蓋茶禮、聯名護手霜與復古家電</p></div><a class="link-btn" href="gifts.html">查看全部 →</a></div>
+      <div class="grid-3" id="featuredGrid"></div>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="giftModal">
+    <div class="modal">
+      <div class="modal-head"><div><div class="badge" id="modalStyle"></div><h3 id="modalTitle" style="margin-top:8px;"></h3></div><button class="close-btn" id="closeModal">✕</button></div>
+      <div class="price-pill" id="modalPrice"></div>
+      <p id="modalDesc" style="margin-bottom:12px;"></p>
+      <p><strong>優點：</strong><span id="modalPros"></span></p>
+      <p><strong>留意：</strong><span id="modalCons"></span></p>
+    </div>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>禮物篩選器｜冬日贈禮選物誌</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">🎄</span><span>冬日贈禮選物誌</span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">首頁</a>
+        <a class="nav-link active" href="gifts.html">禮物篩選</a>
+        <a class="nav-link" href="guide.html">挑禮指南</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">🌙 深色模式</button>
+    </div>
+  </header>
+  <main class="container section">
+    <div class="section-head">
+      <div><h1>禮物篩選器</h1><p>同時設定預算上限與風格標籤</p></div>
+      <button class="btn btn-primary" id="randomPickBtn" type="button">🎲 符合條件隨機抽</button>
+    </div>
+    <section class="filter-panel">
+      <div class="filter-group">
+        <span class="filter-label">預算</span>
+        <button class="chip active" data-budget="all">全部</button>
+        <button class="chip" data-budget="300">300 元左右</button>
+        <button class="chip" data-budget="500">500 元左右</button>
+        <button class="chip" data-budget="2000">2,000 元以上</button>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">風格</span>
+        <button class="chip active" data-style="all">全部</button>
+        <button class="chip" data-style="practical">實用質感</button>
+        <button class="chip" data-style="scent">香氛療癒</button>
+        <button class="chip" data-style="fun">趣味搞怪</button>
+        <button class="chip" data-style="home">居家大禮</button>
+      </div>
+      <div class="toolbar">
+        <input class="input" id="searchInput" type="search" placeholder="搜尋品名、場合或關鍵字" />
+        <select class="select" id="sortSelect">
+          <option value="default">預設順序</option>
+          <option value="price-asc">價格：低到高</option>
+          <option value="price-desc">價格：高到低</option>
+        </select>
+      </div>
+    </section>
+    <p id="resultCount" style="color:var(--muted);margin-bottom:14px;"></p>
+    <div class="grid-3" id="giftsGrid"></div>
+  </main>
+  <div class="modal-backdrop" id="giftModal">
+    <div class="modal">
+      <div class="modal-head"><div><div class="badge" id="modalStyle"></div><h3 id="modalTitle" style="margin-top:8px;"></h3></div><button class="close-btn" id="closeModal">✕</button></div>
+      <div class="price-pill" id="modalPrice"></div>
+      <p id="modalDesc" style="margin-bottom:12px;"></p>
+      <p><strong>優點：</strong><span id="modalPros"></span></p>
+      <p><strong>留意：</strong><span id="modalCons"></span></p>
+    </div>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
